@@ -4,7 +4,7 @@ Database Schema Migration System for Common Lisp
 
 |---------+-----------------------------------------------|
 | source  | git:https://github.com/dnaeon/cl-migratum.git |
-| commit  | 2112362                                       |
+| commit  | 87cebe4                                       |
 | systems | cl-migratum                                   |
 |---------+-----------------------------------------------|
  
